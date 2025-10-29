@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <header>
+          <a href="#" class="logo">N+ bookstore<span>.</span></a>
+
+          <nav class="navbar">
+            <a href="home.html">home</a>
+            <a href="about.html">about</a>
+            <a href="books.html">books</a>
+            <a href="register.html">register</a>
+            <a href="contact.html">contact</a>
+          </nav>
+        </header>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        
+          
+
+        <style>
+          :root {
+            --pink: #e84393;
+          }
+
+          * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            outline: none;
+            border: none;
+            text-decoration: none;
+            text-transform: capitalize;
+            transition: 0.2s linear;
+          }
+
+          html {
+            font-size: 62.5%;
+            scroll-behavior: smooth;
+            scroll-padding-top: 6rem;
+            overflow-x: hidden;
+          }
+
+          section {
+            padding: 2rem 9%;
+          }
+
+          .btn {
+            display: inline-block;
+            margin-top: 1rem;
+            border-radius: 5rem;
+            background: #333;
+            color: #fff;
+            padding: 1rem 2rem;
+            cursor: pointer;
+            font-size: 1.7rem;
+          }
+
+          .btn:hover {
+            background: var(--pink);
+          }
+
+          header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: #343434;
+            padding: 2rem 9%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 1000;
+            box-shadow: 0 0.5rem 1rem rgba(20, 5, 187, 0.379);
+          }
+
+          header .logo {
+            font-size: 3rem;
+            color: white;
+            font-weight: bolder;
+          }
+
+          header .logo span {
+            color: var(--pink);
+          }
+
+          header .navbar a {
+            font-size: 2rem;
+            padding: 0 1.5rem;
+            color: whitesmoke;
+          }
+
+          header .navbar a:hover {
+            color: var(--pink);
+          }
+        </style>
+      
+      <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Registration Form</title>
+  </head>
+
+  <body>
+    <div class="main">
+      <input type="checkbox" id="chk" aria-hidden="true" />
+
+      <div class="signup">
+        <form action="/">
+          <label for="chk" aria-hidden="true">sign up</label>
+          <input type="text" name="txt" placeholder="User name" required="" />
+
+          <input
+            type="email"
+            name="email"
+            id=""
+            placeholder="Email"
+            required=""
+          />
+
+          <input
+            type="password"
+            name="pswd"
+            placeholder="password"
+            id=""
+            required=""
+          />
+
+          <input
+            type="password"
+            name="pawd"
+            placeholder="confirm password"
+            id=""
+            required=""
+          />
+
+          <button>Signup</button>
+        </form>
+      </div>
+
+      <div class="login">
+        <form action="/">
+          <label for="chk" aria-hidden="true">Login</label>
+          <input
+            type="email"
+            name="email"
+            id=""
+            placeholder="Email or User name"
+            required=""
+          />
+
+          <input
+            type="password"
+            name="password"
+            id=""
+            placeholder="password"
+            required=""
+          />
+
+          <button>Login</button>
+          <p>Don't have account <a href="#">Create account</a>.</p>
+        </form>
+          
+        
+      </div>
+    </div>
+  </body>
+  </html>
+
+
+
+
+<style>
+
+
+  body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: sans-serif;
+  }
+
+  .main {
+    width: 350px;
+    height: 480px;
+    background: rgb(111, 128, 224);
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 5px 30px 50px black;
+  }
+
+  #chk {
+    display: none;
+  }
+
+  .signup {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  label {
+    color: white;
+    font-size: 35px;
+    justify-content: center;
+    display: flex;
+    margin: 60px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+    margin-bottom: 10px;
+  }
+
+  input {
+    width: 60%;
+    height: 20px;
+    background: white;
+    justify-content: center;
+    display: flex;
+    margin: 18px auto;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+  }
+
+  button {
+    width: 60%;
+    height: 40px;
+    margin: 10px auto;
+    justify-content: center;
+    display: block;
+    color: white;
+    background: blue;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 18px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s ease-in;
+    cursor: pointer;
+    box-shadow: 5px 20px 40px black;
+  }
+
+  button:hover {
+    background: rgb(20, 57, 105);
+  }
+
+  .login {
+    height: 460px;
+    background: #eee;
+    border-radius: 60% / 10%;
+    transform: translateY(-180px);
+    transition: 0.8s ease-in-out;
+  }
+
+  .login label {
+    color: #573b8a;
+    transform: scale(0.6);
+  }
+
+  .login p {
+    text-align: center;
+    padding: 20px;
+  }
+
+  #chk:checked ~ .login {
+    transform: translateY(-500px);
+  }
+
+  #chk:checked ~ .login label {
+    transform: scale(1);
+  }
+
+  #chk:checked ~ .signup label {
+    transform: scale(0.6);
+  }
+
+  .container * {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: white;
+}
+footer {
+  background: #343434;
+  padding-top: 50px;
+}
+.container {
+  width: 1140px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+.footer-content {
+  width: 33.3%;
+}
+h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.footer-content p {
+  width: 190px;
+  margin: auto;
+  padding: 7px;
+}
+.footer-content ul {
+  text-align: center;
+}
+.list {
+  padding: 0;
+}
+.list li {
+  width: auto;
+  text-align: center;
+  list-style-type: none;
+  padding: 7px;
+  position: relative;
+}
+.list li::before {
+  content: "";
+  position: absolute;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  top: 100%;
+  width: 0;
+  height: 2px;
+  background: #30daf1;
+  transition-duration: 0.5s;
+}
+.list li:hover::before {
+  width: 70px;
+}
+.social-icons {
+  text-align: center;
+  padding: 0;
+}
+.social-icons li {
+  display: inline-block;
+  text-align: center;
+  padding: 5px;
+}
+.social-icons i {
+  color: white;
+  font-size: 25px;
+}
+a {
+  text-decoration: none;
+}
+a:hover {
+  color: aqua;
+}
+
+.social-icons i:hover {
+  color: aqua;
+}
+.bottom-bar {
+  background: aqua;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 50px;
+}
+.bottom-bar p {
+  color: #343434;
+  margin: 0;
+  font-size: 16px;
+  padding: 7px;
+}
+
+
+</style>
+
